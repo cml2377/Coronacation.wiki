@@ -1,3 +1,1 @@
-* Home
-* Users
-* Little Sacks
+This is a sidebar! This will explain what this Wiki does, I suppose.
