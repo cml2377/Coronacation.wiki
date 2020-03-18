@@ -1,3 +1,3 @@
-Welcome to the Coronacation wiki!
+# Welcome to the Coronacation wiki!
 
 Below is our Wireframe for this project.
